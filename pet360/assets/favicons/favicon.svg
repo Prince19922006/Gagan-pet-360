@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#FFFFFF"/>
+  <!-- 360-degree Light Blue Halo Ring -->
+  <path d="M 64 14 A 50 50 0 1 1 20 88" fill="none" stroke="#7EC8E3" stroke-width="11" stroke-linecap="round"/>
+  <path d="M 20 88 L 13 72 L 30 77 Z" fill="#7EC8E3"/>
+  <!-- Light Brown Paw Pads -->
+  <ellipse cx="43" cy="51" rx="8.5" ry="11" transform="rotate(-18 43 51)" fill="#C8A27A"/>
+  <ellipse cx="58" cy="41" rx="8.5" ry="11.5" transform="rotate(-5 58 41)" fill="#C8A27A"/>
+  <ellipse cx="75" cy="42" rx="8.5" ry="11.5" transform="rotate(8 75 42)" fill="#C8A27A"/>
+  <ellipse cx="89" cy="54" rx="8.5" ry="11" transform="rotate(22 89 54)" fill="#C8A27A"/>
+  <path d="M 64 58 C 48 58, 38 72, 41 84 C 44 94, 54 94, 64 90 C 74 94, 84 94, 87 84 C 90 72, 80 58, 64 58 Z" fill="#C8A27A"/>
+  <!-- Soft Coral Light Red Heart Center -->
+  <path d="M 64 84 C 64 84, 52 76, 52 69.5 C 52 65.8, 55 63.5, 58.3 63.5 C 60.8 63.5, 62.8 65, 64 67 C 65.2 65, 67.2 63.5, 69.7 63.5 C 73 63.5, 76 65.8, 76 69.5 C 76 76, 64 84, 64 84 Z" fill="#F08A8A"/>
+</svg>

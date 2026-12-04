@@ -1,0 +1,12 @@
+# Exclude third-party cloned repository
+rea/
+
+# Dependencies & Expo build caches
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.DS_Store
+Thumbs.db
+.claude/
